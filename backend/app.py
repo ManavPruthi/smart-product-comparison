@@ -6,7 +6,7 @@ from matching import ProductMatcher  # keep matcher if needed later
 from utils import extract_product_keywords, build_search_query
 from scrapers import (
     FlipkartScraper,
-    SnapdealScraper,
+    SnapdealScraper ,
 )
 import sys
 import traceback
